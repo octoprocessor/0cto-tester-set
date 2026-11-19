@@ -1,6 +1,6 @@
 # 0cto tester set
 
-Split 7z volumes, published as release assets.
+Split 7z volumes for testing.
 
 ## What this is
 
@@ -9,15 +9,10 @@ Split 7z volumes, published as release assets.
 - Each archive holds one MO2 mod, including its plugin(s).
 - Windows' built-in zip cannot read a split set; use 7-Zip.
 
-## Terms
+## Testing only
 
-- Everything here is my work unless a file says otherwise.
-- **All rights reserved.** No licence is granted -- not CC0, not CC-BY, not GPL.
-- Read it and test it. Please do not redistribute, reupload, mirror, or reuse these
-  files in a mod you publish.
-- Some assets may include third-party material under separate terms. If you believe
+- These are beta builds, not a release. No support and no update promises.
+- Please do not mirror or reupload the archives -- keep everyone on the same build by
+  getting them from here.
+- Some files in these archives are not mine and carry their own terms. If you believe
   something here is yours and should not be, tell me and I will remove it.
-
-## Not a release
-
-- Test builds. No support, no update promises.
