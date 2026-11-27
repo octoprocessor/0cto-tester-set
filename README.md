@@ -2,6 +2,14 @@
 
 Split 7z volumes for testing.
 
+## Current builds
+
+1. **`0ctoRim Landscape AIO` -> `0P0.1.0`**. Full set in 7 parts, plus an update for anyone who already has the previous build.
+2. **`Octos Volcanic Tundra and Crags` -> `0P0.2.0`**. One archive.
+3. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
+
+The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge. Direct download links are in each release.
+
 ## What this is
 
 - Landscape and seasonal art I made for Skyrim SE, packaged for testing.
