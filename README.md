@@ -1,32 +1,67 @@
 # 0cto tester set
 
-Split 7z volumes for testing.
+Test builds of the landscape and seasonal art I made for Skyrim SE.
 
 ## Current builds
 
-1. **`0ctoRim Landscape AIO` -> `0P0.1.0`**. Full set in 7 parts, plus an update for anyone who already has the previous build.
-2. **`Octos Volcanic Tundra and Crags` -> `0P0.2.0`**. One archive.
-3. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
+1. `0ctoRim Landscape AIO` -> `0P0.27.0`. The whole AIO package in five parts (`0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`), plus `0ctoRim.Landscape.AIO.update-0P0.27.0.7z` for an install that is on `0P0.1.0` and its update.
+2. `Octos Volcanic Tundra and Crags` -> `0P0.27.0` update (`Octos.Volcanic.Tundra.and.Crags.update-0P0.27.0.7z`). Full set: `0P0.19.0`.
+3. `0ctosSurvey Dirt and Mud` -> `0P0.18.0`.
+4. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
 
-The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge. Direct download links are in each release.
+The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge.
+
+## The easy way: Get-AIO.ps1
+
+1. Download `Get-AIO.ps1` from this repository into a folder of your choice.
+2. Open PowerShell in that folder and run:
+   `powershell -NoProfile -ExecutionPolicy Bypass -File Get-AIO.ps1`
+3. The script asks GitHub for the newest AIO build, downloads every part, joins them into one `.7z` and checks the archive with 7-Zip.
+4. Drag the finished `.7z` onto the Vortex Mods pane (or use Mods -> Install from file) and answer the installer page.
+
+It needs 7-Zip from https://www.7-zip.org/, about 14 GB of free disk space and the download itself.
+
+## By hand
+
+1. Open the release for the build you want.
+2. Download every part of the set into one folder, for example `0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`.
+3. GitHub stores asset names with dots instead of spaces. Keep the parts named as they arrive; only the order matters.
+4. Join the parts into one file, from `001` upward:
+   `copy /b "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001"+"...002"+"...003"+"...004"+"...005" "0ctoRim Landscape AIO 0P0.27.0 FOMOD.7z"`
+5. Drag the joined `.7z` into Vortex, or open it with 7-Zip.
+
+Windows' built-in zip cannot read a split set; use 7-Zip.
+
+## Updating an existing AIO install
+
+1. `0ctoRim.Landscape.AIO.update-0P0.27.0.7z` applies over `0P0.1.0` plus `update-0P0.1.0`.
+2. Extract it into the same folder as the existing AIO mod, and let it overwrite the files it carries.
+3. It does not carry the 93 Discover meshes that are new in `0P0.27.0`. Those come in the FOMOD package.
+4. It does not delete anything. `0ctoRim-Landscape-AIO-0P0.27.0-delete-list.txt` in this repository lists the 202 paths that are no longer part of the AIO.
+
+## What the AIO needs
+
+1. `Octo's Mountains` - provides `Octos Mountains.esp`. The archive is in the `testers-2026-11-19` release (`Octos.Mountains.7z.001` to `.005`).
+2. `Octos Volcanic Tundra and Crags` - provides `OctosVolcanicCrags.esm`. The newest full set is `Octos Volcanic Tundra and Crags 0P0.19.0.7z` in the `0P0.19.0` release; it is also in `testers-2026-11-19`.
+3. Both plugins are masters of the AIO plugin. The AIO will not load without them.
 
 ## What this is
 
-- Landscape and seasonal art I made for Skyrim SE, packaged for testing.
-- Download **every part** of a set into one folder, then extract the `.001` with 7-Zip.
-- Each archive holds one MO2 mod, including its plugin(s).
-- Windows' built-in zip cannot read a split set; use 7-Zip.
+1. Landscape and seasonal art I made for Skyrim SE, packaged for testing.
+2. Each archive holds one mod, including its plugin or plugins.
+3. The AIO package also carries its optional patches and an installer page.
+4. Windows' built-in zip cannot read a split set; use 7-Zip.
 
 ## Textures
 
-- The textures in these archives are mine, and are not licensed for reuse.
-- **Do not change or convert them, and do not upload them anywhere else, without my explicit
-  permission.** Ask me first.
-- Some textures are not mine and carry their own terms; those terms apply to them, not to this note.
-- If you believe something here is yours and should not be, tell me and I will remove it.
+1. The textures in these archives are mine, and are not licensed for reuse.
+2. **Do not change or convert them, and do not upload them anywhere else, without my explicit
+   permission.** Ask me first.
+3. Some textures are not mine and carry their own terms; those terms apply to them, not to this note.
+4. If you believe something here is yours and should not be, tell me and I will remove it.
 
 ## Testing only
 
-- These are beta builds, not a release. No support and no update promises.
-- Please do not mirror or reupload the archives -- keep everyone on the same build by getting
-  them from here.
+1. These are beta builds, not a release. No support and no update promises.
+2. Please do not mirror or reupload the archives -- keep everyone on the same build by getting
+   them from here.
