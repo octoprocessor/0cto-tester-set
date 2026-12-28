@@ -12,15 +12,15 @@ Test builds of the landscape and seasonal art I made for Skyrim SE.
 
 The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge.
 
-## The easy way: Get-AIO.ps1
+## The easy way: the Get-*.ps1 scripts
 
-1. Download `Get-AIO.ps1` from this repository into a folder of your choice.
-2. Open PowerShell in that folder and run:
+1. Download the scripts you need from this repository into a folder of your choice: `Get-AIO.ps1` for the AIO package, `Get-OctosMountains.ps1` for Octo's Mountains and `Get-VolcanicCrags.ps1` for Octos Volcanic Tundra and Crags.
+2. Open PowerShell in that folder and run one of them, for example:
    `powershell -NoProfile -ExecutionPolicy Bypass -File Get-AIO.ps1`
-3. The script asks GitHub for the newest AIO build, downloads every part, joins them into one `.7z` and checks the archive with 7-Zip.
-4. Drag the finished `.7z` onto the Vortex Mods pane (or use Mods -> Install from file) and answer the installer page.
+3. The script asks GitHub for the newest build of that mod, downloads every part, joins them into one `.7z` and checks the archive with 7-Zip.
+4. Drag the finished `.7z` onto the Vortex Mods pane (or use Mods -> Install from file) and answer the installer page when one appears.
 
-It needs 7-Zip from https://www.7-zip.org/, about 14 GB of free disk space and the download itself.
+Each script needs 7-Zip from https://www.7-zip.org/ and free disk space for the download plus room for the joined archive.
 
 ## By hand
 
@@ -47,6 +47,7 @@ Windows' built-in zip cannot read a split set; use 7-Zip.
 1. `Octo's Mountains` - provides `Octos Mountains.esp`. The archive is in the `testers-2026-11-19` release (`Octos.Mountains.7z.001` to `.005`).
 2. `Octos Volcanic Tundra and Crags` - provides `OctosVolcanicCrags.esm`. The newest full set is `Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z` in the `0P0.28.0` release.
 3. Both plugins are masters of the AIO plugin. The AIO will not load without them.
+4. `Get-OctosMountains.ps1` and `Get-VolcanicCrags.ps1` in this repository fetch these two mods for you.
 
 ## What this is
 
