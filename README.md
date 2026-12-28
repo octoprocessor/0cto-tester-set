@@ -29,6 +29,7 @@ It needs 7-Zip from https://www.7-zip.org/, about 14 GB of free disk space and t
 4. Join the parts into one file, from `001` upward:
    `copy /b "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001"+"...002"+"...003"+"...004"+"...005" "0ctoRim Landscape AIO 0P0.27.0 FOMOD.7z"`
 5. Drag the joined `.7z` into Vortex, or open it with 7-Zip.
+6. `SHA256SUMS-0P0.27.0.txt` in this repository holds the sha256 of every part, the joined FOMOD and both updates, if you want to check the download.
 
 Windows' built-in zip cannot read a split set; use 7-Zip.
 
