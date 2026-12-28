@@ -4,10 +4,11 @@ Test builds of the landscape and seasonal art I made for Skyrim SE.
 
 ## Current builds
 
-1. `0ctoRim Landscape AIO` -> `0P0.27.0`. The whole AIO package in five parts (`0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`), plus `0ctoRim.Landscape.AIO.update-0P0.27.0.7z` for an install that is on `0P0.1.0` and its update.
-2. `Octos Volcanic Tundra and Crags` -> `0P0.27.0` update (`Octos.Volcanic.Tundra.and.Crags.update-0P0.27.0.7z`). Full set: `0P0.19.0`.
-3. `0ctosSurvey Dirt and Mud` -> `0P0.18.0`.
-4. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
+1. `0ctoRim Landscape AIO` -> full package `0P0.27.0`, in five parts (`0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`) in the `0P0.27.0` release. Then apply `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` from the `0P0.28.0` release on top of it.
+2. `0ctoRim Landscape AIO update-0P0.27.0.7z` (in the `0P0.27.0` release) is for an install that is on `0P0.1.0` and its update.
+3. `Octos Volcanic Tundra and Crags` -> `0P0.28.0` full set (`Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z`) and update (`Octos.Volcanic.Tundra.and.Crags.update-0P0.28.0.7z`) in the `0P0.28.0` release.
+4. `0ctosSurvey Dirt and Mud` -> `0P0.18.0`.
+5. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
 
 The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge.
 
@@ -39,11 +40,12 @@ Windows' built-in zip cannot read a split set; use 7-Zip.
 2. Extract it into the same folder as the existing AIO mod, and let it overwrite the files it carries.
 3. It does not carry the 93 Discover meshes that are new in `0P0.27.0`. Those come in the FOMOD package.
 4. It does not delete anything. `0ctoRim-Landscape-AIO-0P0.27.0-delete-list.txt` in this repository lists the 202 paths that are no longer part of the AIO.
+5. A `0P0.27.0` install then takes `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` from the `0P0.28.0` release.
 
 ## What the AIO needs
 
 1. `Octo's Mountains` - provides `Octos Mountains.esp`. The archive is in the `testers-2026-11-19` release (`Octos.Mountains.7z.001` to `.005`).
-2. `Octos Volcanic Tundra and Crags` - provides `OctosVolcanicCrags.esm`. The newest full set is `Octos Volcanic Tundra and Crags 0P0.19.0.7z` in the `0P0.19.0` release; it is also in `testers-2026-11-19`.
+2. `Octos Volcanic Tundra and Crags` - provides `OctosVolcanicCrags.esm`. The newest full set is `Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z` in the `0P0.28.0` release.
 3. Both plugins are masters of the AIO plugin. The AIO will not load without them.
 
 ## What this is
