@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T00:28:54Z",
+  "generated": "2026-12-29T03:01:45Z",
   "repo": "octoprocessor/0cto-tester-set",
   "note": "Written by tools\\write_current_builds.py from the GitHub releases. Get-AIO-Set.ps1 downloads every part listed here, joins each set into one .7z and checks it with 7-Zip.",
   "mods": [
@@ -54,17 +54,17 @@
     {
       "mod": "Octos Volcanic Tundra and Crags",
       "provides": "OctosVolcanicCrags.esm",
-      "version": "0P0.28.0",
-      "release": "0P0.28.0",
-      "published": "2026-12-28T07:36:16Z",
-      "archive": "Octos Volcanic Tundra and Crags 0P0.28.0.7z",
+      "version": "0P0.29.0",
+      "release": "0P0.29.0",
+      "published": "2026-12-29T01:25:00Z",
+      "archive": "Octos Volcanic Tundra and Crags 0P0.29.0.7z",
       "parts": [
         {
-          "name": "Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z",
-          "size": 1244064572,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.28.0/Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z",
-          "release": "0P0.28.0",
-          "published": "2026-12-28T07:36:16Z"
+          "name": "Octos.Volcanic.Tundra.and.Crags.0P0.29.0.7z",
+          "size": 1244065341,
+          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.29.0/Octos.Volcanic.Tundra.and.Crags.0P0.29.0.7z",
+          "release": "0P0.29.0",
+          "published": "2026-12-29T01:25:00Z"
         }
       ],
       "updates": [],
@@ -73,56 +73,48 @@
     {
       "mod": "0ctoRim Landscape AIO",
       "provides": "0ctoRim Landscape.esp",
-      "version": "0P0.27.0",
-      "release": "0P0.27.0",
-      "published": "2026-12-28T00:47:17Z",
-      "archive": "0ctoRim Landscape AIO 0P0.27.0 FOMOD.7z",
+      "version": "0P0.29.0",
+      "release": "0P0.29.0",
+      "published": "2026-12-29T01:25:00Z",
+      "archive": "0ctoRim Landscape AIO 0P0.29.0 FOMOD.7z",
       "parts": [
         {
-          "name": "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001",
+          "name": "0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.001",
           "size": 1992294400,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.27.0/0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001",
-          "release": "0P0.27.0",
-          "published": "2026-12-28T00:47:17Z"
+          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.29.0/0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.001",
+          "release": "0P0.29.0",
+          "published": "2026-12-29T01:25:00Z"
         },
         {
-          "name": "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.002",
+          "name": "0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.002",
           "size": 1992294400,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.27.0/0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.002",
-          "release": "0P0.27.0",
-          "published": "2026-12-28T00:47:17Z"
+          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.29.0/0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.002",
+          "release": "0P0.29.0",
+          "published": "2026-12-29T01:25:00Z"
         },
         {
-          "name": "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.003",
+          "name": "0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.003",
           "size": 1992294400,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.27.0/0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.003",
-          "release": "0P0.27.0",
-          "published": "2026-12-28T00:47:17Z"
+          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.29.0/0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.003",
+          "release": "0P0.29.0",
+          "published": "2026-12-29T01:25:00Z"
         },
         {
-          "name": "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.004",
+          "name": "0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.004",
           "size": 1992294400,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.27.0/0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.004",
-          "release": "0P0.27.0",
-          "published": "2026-12-28T00:47:17Z"
+          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.29.0/0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.004",
+          "release": "0P0.29.0",
+          "published": "2026-12-29T01:25:00Z"
         },
         {
-          "name": "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.005",
-          "size": 518606245,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.27.0/0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.005",
-          "release": "0P0.27.0",
-          "published": "2026-12-28T00:47:17Z"
+          "name": "0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.005",
+          "size": 444789191,
+          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.29.0/0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.005",
+          "release": "0P0.29.0",
+          "published": "2026-12-29T01:25:00Z"
         }
       ],
-      "updates": [
-        {
-          "version": "0P0.28.0",
-          "release": "0P0.28.0",
-          "name": "0ctoRim.Landscape.AIO.update-0P0.28.0.7z",
-          "size": 81975593,
-          "url": "https://github.com/octoprocessor/0cto-tester-set/releases/download/0P0.28.0/0ctoRim.Landscape.AIO.update-0P0.28.0.7z"
-        }
-      ],
+      "updates": [],
       "order": 3
     }
   ]
