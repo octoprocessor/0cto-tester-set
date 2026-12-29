@@ -6,10 +6,10 @@ Test builds of the landscape and seasonal art I made for Skyrim SE.
 
 ## Current builds
 
-1. `0ctoRim Landscape AIO` -> full package `0P0.27.0`, in five parts (`0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`) in the `0P0.27.0` release. Then apply `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` from the `0P0.28.0` release on top of it.
-2. `0ctoRim Landscape AIO update-0P0.27.0.7z` (in the `0P0.27.0` release) is for an install that is on `0P0.1.0` and its update.
-3. `Octos Volcanic Tundra and Crags` -> `0P0.28.0` full set (`Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z`) and update (`Octos.Volcanic.Tundra.and.Crags.update-0P0.28.0.7z`) in the `0P0.28.0` release.
-4. `0ctosSurvey Dirt and Mud` -> `0P0.18.0`.
+1. `0ctoRim Landscape AIO` -> full package `0P0.29.0`, in five parts (`0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.001` to `.005`) in the `0P0.29.0` release.
+2. `Octos Volcanic Tundra and Crags` -> `0P0.29.0` full set (`Octos.Volcanic.Tundra.and.Crags.0P0.29.0.7z`) and update (`Octos.Volcanic.Tundra.and.Crags.update-0P0.29.0.7z`) in the `0P0.29.0` release.
+3. `0ctosSurvey Dirt and Mud` -> `0P0.18.0`.
+4. Older AIO installs: the `0P0.27.0` package with `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` and then `0ctoRim.Landscape.AIO.update-0P0.29.0.7z` on top.
 5. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
 
 The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge.
@@ -40,27 +40,28 @@ Each script needs 7-Zip from https://www.7-zip.org/ and free disk space for the 
 ## By hand
 
 1. Open the release for the build you want.
-2. Download every part of the set into one folder, for example `0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`.
+2. Download every part of the set into one folder, for example `0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.001` to `.005`.
 3. GitHub stores asset names with dots instead of spaces. Keep the parts named as they arrive; only the order matters.
 4. Join the parts into one file, from `001` upward:
-   `copy /b "0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001"+"...002"+"...003"+"...004"+"...005" "0ctoRim Landscape AIO 0P0.27.0 FOMOD.7z"`
+   `copy /b "0ctoRim.Landscape.AIO.0P0.29.0.FOMOD.7z.001"+"...002"+"...003"+"...004"+"...005" "0ctoRim Landscape AIO 0P0.29.0 FOMOD.7z"`
 5. Drag the joined `.7z` into Vortex, or open it with 7-Zip.
-6. `SHA256SUMS-0P0.27.0.txt` in this repository holds the sha256 of every part, the joined FOMOD and both updates, if you want to check the download.
+6. `SHA256SUMS-0P0.29.0.txt` in this repository holds the sha256 of every part, the joined FOMOD, both AIO updates and the Crags archives, if you want to check the download.
 
 Windows' built-in zip cannot read a split set; use 7-Zip.
 
 ## Updating an existing AIO install
 
-1. `0ctoRim.Landscape.AIO.update-0P0.27.0.7z` applies over `0P0.1.0` plus `update-0P0.1.0`.
-2. Extract it into the same folder as the existing AIO mod, and let it overwrite the files it carries.
-3. It does not carry the 93 Discover meshes that are new in `0P0.27.0`. Those come in the FOMOD package.
-4. It does not delete anything. `0ctoRim-Landscape-AIO-0P0.27.0-delete-list.txt` in this repository lists the 202 paths that are no longer part of the AIO.
-5. A `0P0.27.0` install then takes `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` from the `0P0.28.0` release.
+1. `0ctoRim.Landscape.AIO.update-0P0.29.0.7z` applies over `0P0.1.0` plus `update-0P0.1.0`, then `update-0P0.27.0` and `update-0P0.28.0`.
+2. An install of the `0P0.27.0` FOMOD takes `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` from the `0P0.28.0` release, then `0ctoRim.Landscape.AIO.update-0P0.29.0.7z` from the `0P0.29.0` release.
+3. Extract each into the same folder as the existing AIO mod, and let it overwrite the files it carries.
+4. The updates do not carry the 93 Discover meshes that are new in `0P0.27.0`. Those come in the FOMOD package.
+5. The updates do not delete anything. `0ctoRim-Landscape-AIO-0P0.27.0-delete-list.txt` in this repository lists the 202 paths that are no longer part of the AIO.
+6. The simplest way remains a fresh install from the `0P0.29.0` FOMOD package.
 
 ## What the AIO needs
 
 1. `Octo's Mountains` - provides `Octos Mountains.esp`. The archive is in the `testers-2026-11-19` release (`Octos.Mountains.7z.001` to `.005`).
-2. `Octos Volcanic Tundra and Crags` - provides `OctosVolcanicCrags.esm`. The newest full set is `Octos.Volcanic.Tundra.and.Crags.0P0.28.0.7z` in the `0P0.28.0` release.
+2. `Octos Volcanic Tundra and Crags` - provides `OctosVolcanicCrags.esm`. The newest full set is `Octos.Volcanic.Tundra.and.Crags.0P0.29.0.7z` in the `0P0.29.0` release.
 3. Both plugins are masters of the AIO plugin. The AIO will not load without them.
 4. `Get-OctosMountains.ps1` and `Get-VolcanicCrags.ps1` in this repository fetch these two mods for you.
 
