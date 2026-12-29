@@ -88,6 +88,51 @@ function Find-SevenZip {
     return $null
 }
 
+# A small progress window carrying the octopus-in-a-gear icon.  Windows Terminal does not show a
+# console program's own icon, so a classic console host is not enough; this window shows it
+# everywhere.  Optional: with -List, or if WinForms is unavailable, the script runs console-only.
+$form = $null
+$statusLabel = $null
+function Show-Status([string]$Text) {
+    if ($script:form) {
+        try {
+            $script:statusLabel.Text = $Text
+            [System.Windows.Forms.Application]::DoEvents()
+        } catch { }
+    }
+}
+if (-not $List) {
+    try {
+        Add-Type -AssemblyName System.Windows.Forms
+        Add-Type -AssemblyName System.Drawing
+        $form = New-Object System.Windows.Forms.Form
+        $form.Text = '0cto tester set - download'
+        $form.Width = 540
+        $form.Height = 150
+        $form.StartPosition = 'CenterScreen'
+        $form.FormBorderStyle = 'FixedDialog'
+        $form.MaximizeBox = $false
+        $form.TopMost = $true
+        if (Test-Path -LiteralPath $iconPath) { $form.Icon = New-Object System.Drawing.Icon $iconPath }
+        $statusLabel = New-Object System.Windows.Forms.Label
+        $statusLabel.Dock = 'Fill'
+        $statusLabel.Padding = New-Object System.Windows.Forms.Padding(10)
+        $statusLabel.Font = New-Object System.Drawing.Font('Segoe UI', 9)
+        $statusLabel.Text = 'starting ...'
+        $progress = New-Object System.Windows.Forms.ProgressBar
+        $progress.Dock = 'Bottom'
+        $progress.Height = 16
+        $progress.Style = 'Marquee'
+        $progress.MarqueeAnimationSpeed = 30
+        $form.Controls.Add($statusLabel)
+        $form.Controls.Add($progress)
+        $form.Show()
+        [System.Windows.Forms.Application]::DoEvents()
+    } catch {
+        $form = $null
+    }
+}
+
 Write-Host "reading the current builds list from GitHub ..."
 try {
     $doc = Invoke-RestMethod -Method Get -Uri $ListUrl -Headers @{ 'User-Agent' = 'Get-AIO-Set' }
@@ -128,9 +173,11 @@ New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 function Get-Part([string]$Url, [string]$Dest, [int64]$Size) {
     if ((Test-Path -LiteralPath $Dest) -and ((Get-Item -LiteralPath $Dest).Length -eq $Size)) {
         Write-Host ("   have   {0}" -f (Split-Path -Leaf $Dest))
+        Show-Status ("have   " + (Split-Path -Leaf $Dest))
         return $true
     }
     Write-Host ("   get    {0}" -f (Split-Path -Leaf $Dest))
+    Show-Status ("downloading " + (Split-Path -Leaf $Dest))
     if ($haveCurl) {
         $curlArgs = @('-L', '--fail', '--retry', '5', '--retry-delay', '3')
         if (Test-Path -LiteralPath $Dest) { $curlArgs += @('-C', '-') }
@@ -159,6 +206,7 @@ foreach ($m in $mods) {
     Write-Host ""
     Write-Host "$($m.mod) $($m.version)"
     Write-Host "   into $dir"
+    Show-Status ("$($m.mod) $($m.version)")
 
     $parts = @($m.parts)
     $local = @()
@@ -173,6 +221,7 @@ foreach ($m in $mods) {
     $out = Join-Path $OutDir $m.archive
     Write-Host ""
     Write-Host "   joining $($local.Count) part(s) into $($m.archive) ..."
+    Show-Status ("joining $($m.archive)")
     if (Test-Path -LiteralPath $out) { Remove-Item -LiteralPath $out -Force }
     if ($local.Count -eq 1) {
         Copy-Item -LiteralPath $local[0] -Destination $out -Force
@@ -193,6 +242,7 @@ foreach ($m in $mods) {
     Write-Host ("   wrote {0}  ({1:N0} bytes)" -f $out, $len)
 
     if ($sevenZip) {
+        Show-Status ("checking $($m.archive)")
         & $sevenZip t $out | Select-Object -Last 4
         if ($LASTEXITCODE -ne 0) {
             Write-Host "7-Zip rejected $($m.archive) (exit $LASTEXITCODE). Delete $dir and run the script again."
@@ -225,6 +275,8 @@ if (-not $sevenZip) {
     Write-Host ""
     Write-Host "7-Zip was not found, so the archives were not test-opened. Install it from https://www.7-zip.org/download.html."
 }
+
+if ($form) { try { $form.Close(); $form.Dispose() } catch { }; $form = $null }
 
 Write-Host ""
 Write-Host "done. Files in $OutDir :"
