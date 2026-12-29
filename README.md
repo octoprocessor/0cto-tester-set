@@ -2,6 +2,8 @@
 
 Test builds of the landscape and seasonal art I made for Skyrim SE.
 
+![octopus in a gear](octo-gear.png)
+
 ## Current builds
 
 1. `0ctoRim Landscape AIO` -> full package `0P0.27.0`, in five parts (`0ctoRim.Landscape.AIO.0P0.27.0.FOMOD.7z.001` to `.005`) in the `0P0.27.0` release. Then apply `0ctoRim.Landscape.AIO.update-0P0.28.0.7z` from the `0P0.28.0` release on top of it.
@@ -11,6 +13,19 @@ Test builds of the landscape and seasonal art I made for Skyrim SE.
 5. `0P0.0.0` and `testers-2026-11-19` are older builds. They are kept for reference and are superseded.
 
 The newest builds are marked **Pre-release**, which is why GitHub shows an older build under "Latest". Go by this list, not by that badge.
+
+## The quickest way: Get-AIO-Set.ps1
+
+1. Download `Get-AIO-Set.ps1` from this repository into a folder of your choice.
+2. Open PowerShell in that folder and run:
+   `powershell -NoProfile -ExecutionPolicy Bypass -File Get-AIO-Set.ps1`
+3. The script reads `current-builds.json` in this repository. That file lists the newest full set of every mod the AIO needs, with each part and its size.
+4. It downloads every part, joins each set into one `.7z` and checks each archive with 7-Zip. The files are `Octos Mountains.7z`, `Octos Volcanic Tundra and Crags <version>.7z`, `0ctoRim Landscape AIO <version> FOMOD.7z`, and the newest AIO update when the full set is older than the latest build.
+5. It prints the install order. Install the three `.7z` files in Vortex in that order, and answer the installer page.
+6. Then extract the update `.7z` into the installed AIO mod folder, overwriting the files it carries.
+7. Run `Get-AIO-Set.ps1 -List` to see what the script would download without downloading anything.
+
+It needs 7-Zip from https://www.7-zip.org/ and about 36 GB of free disk space.
 
 ## The easy way: the Get-*.ps1 scripts
 
